@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -69,10 +69,15 @@
             $\gdef\proj{\operatorname{proj}}$ $\gdef\comp{\operatorname{comp}}$
             <h2>Announcements</h2>
             <ul>
-              <li class="fragment">HW 13 due Tues</li>
+              <li class="fragment">HW 12 due Tues</li>
               <li class="fragment">Recitation as usual</li>
-              <li class="fragment">No quiz this week.</li>
               <li class="fragment">
+                Quiz 8 this week
+                <ul>
+                  <li>HW10 & HW11</li>
+                </ul>
+              </li>
+              <!-- <li class="fragment">
                 <a
                   href="https://docs.google.com/forms/d/e/1FAIpQLSdvok8IUj2zZhVyUvGKKwlXdekM8-6cNDtMHyFp4kWQ8P4pfw/viewform?usp=dialog"
                   target="_blank"
@@ -81,7 +86,7 @@
                   Final Preference Form
                 </a>
                 due <strong>by Friday</strong>
-              </li>
+              </li> -->
             </ul>
           </section>
         </section>
@@ -322,8 +327,8 @@
                 rel="noopener noreferrer"
                 >unit square</a
               >
-              in the $yz$-plane (oriented in the positive $x$-direction). Compute the flux $\iint_\Omega \vec F\cdot
-              d\vec S$.
+              in the $yz$-plane (oriented in the positive $x$-direction).
+              Compute the flux $\iint_\Omega \vec F\cdot d\vec S$.
             </p>
             <p class="fragment">
               <strong>Solution.</strong>$\int_0^1 \int_0^1 \vec i \cdot \vec i\,
@@ -336,7 +341,8 @@
                 target="_blank"
                 >surface</a
               >
-              $x = 3y(1 - y)$ with $0 \leq y,z \leq 1$ (oriented in the positive $x$-direction).
+              $x = 3y(1 - y)$ with $0 \leq y,z \leq 1$ (oriented in the positive
+              $x$-direction).
             </p>
             <p class="fragment">
               <strong>Solution.</strong>$\int_0^1 \int_0^1 \vec i \cdot (\vec i
@@ -566,14 +572,14 @@
       Reveal.initialize({
         hash: true,
         katex: {
-          version: 'latest',
+          version: "latest",
           delimiters: [
-            { left: '$', right: '$', display: false },
-            { left: '\\(', right: '\\)', display: false },
-            { left: '$$', right: '$$', display: true },
-            { left: '\\[', right: '\\]', display: true },
+            { left: "$", right: "$", display: false },
+            { left: "\\(", right: "\\)", display: false },
+            { left: "$$", right: "$$", display: true },
+            { left: "\\[", right: "\\]", display: true },
           ],
-          ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
+          ignoredTags: ["script", "noscript", "style", "textarea", "pre"],
         },
 
         // Learn about plugins: https://revealjs.com/plugins/
