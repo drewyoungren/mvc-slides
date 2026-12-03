@@ -124,7 +124,7 @@
             </p>
             <div class="r-stretch">
               <iframe
-                src="https://3demos.ctl.columbia.edu/?Y3VycmVudENoYXB0ZXI9SG93K1RvJnNjYWxlPTAuNCZzaG93UGFuZWw9ZmFsc2Umb2JqMF9raW5kPXN1cmZhY2Umb2JqMF9jb2xvcj0lMjM2ODY1YWUmb2JqMF9wYXJhbXNfYT0wJm9iajBfcGFyYW1zX2I9MiZvYmowX3BhcmFtc19jPTAmb2JqMF9wYXJhbXNfZD0yK3BpJm9iajBfcGFyYW1zX3g9dStjb3MlMjh2JTI5Jm9iajBfcGFyYW1zX3k9dStzaW4lMjh2JTI5Jm9iajBfcGFyYW1zX3o9dSZvYmowX3BhcmFtc190MD0wJm9iajBfcGFyYW1zX3QxPTEmb2JqMV9raW5kPWZpZWxkJm9iajFfY29sb3I9JTIzZGM1ZTY2Jm9iajFfcGFyYW1zX3A9MCZvYmoxX3BhcmFtc19xPTAmb2JqMV9wYXJhbXNfcj16Jm9iajFfcGFyYW1zX25WZWM9Ng=="
+                src="https://3demos.ctl.columbia.edu/?c2NhbGU9MC40JnNob3dQYW5lbD1mYWxzZSZncmlkPWZhbHNlJm9ydGhvPWZhbHNlJm9iajBfa2luZD1zdXJmYWNlJm9iajBfY29sb3I9JTIzNjg2NWFlJm9iajBfcGFyYW1zX2E9MCZvYmowX3BhcmFtc19iPTImb2JqMF9wYXJhbXNfYz0wJm9iajBfcGFyYW1zX2Q9MitwaSZvYmowX3BhcmFtc194PXUrY29zJTI4diUyOSZvYmowX3BhcmFtc195PXUrc2luJTI4diUyOSZvYmowX3BhcmFtc196PXUmb2JqMF9wYXJhbXNfdDA9MCZvYmowX3BhcmFtc190MT0xJm9iajBfcGFyYW1zX211PTEmb2JqMV9raW5kPWZpZWxkJm9iajFfY29sb3I9JTIzZGM1ZTY2Jm9iajFfcGFyYW1zX3gwPS0yJm9iajFfcGFyYW1zX3gxPTImb2JqMV9wYXJhbXNfeTA9LTImb2JqMV9wYXJhbXNfeTE9MiZvYmoxX3BhcmFtc196MD0tMiZvYmoxX3BhcmFtc196MT0yJm9iajFfcGFyYW1zX3A9MCZvYmoxX3BhcmFtc19xPTAmb2JqMV9wYXJhbXNfcj16Jm9iajFfcGFyYW1zX25WZWM9Ng=="
                 frameborder="0"
                 width="100%"
                 height="100%"
@@ -212,12 +212,17 @@
               \left( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial
               y} \right)\,\vec k \]
             </p>
-            <p class="fragment smaller">
-              aka the <strong>curl</strong>. The curl measures the spin or
-              rotation of a vector field. It is a vector with the direction
-              giving the axis of rotation and the magnitude indicating the
-              strength of the rotation (as indicated by the right hand rule).
-            </p>
+            <p class="fragment smaller">aka the <strong>curl</strong>.</p>
+          </section>
+          <section>
+            <p>The curl as a vector:</p>
+            <ul>
+              <li class="fragment">points along the axis of rotation</li>
+              <li class="fragment">matches the right-hand rule</li>
+              <li class="fragment">
+                has magnitude relative to the angular velocity of the flow
+              </li>
+            </ul>
           </section>
           <section style="font-size: smaller">
             <h6 class="framelabel">Examples</h6>
@@ -225,7 +230,7 @@
             <p class="fragment">
               Compute the
               <a
-                href="https://3demos.ctl.columbia.edu/?Y3VycmVudENoYXB0ZXI9SG93K1RvJnNjYWxlPTAuMzYmc2hvd1BhbmVsPXRydWUmb2JqMF9raW5kPWZpZWxkJm9iajBfY29sb3I9JTIzMGQwODg3Jm9iajBfYW5pbWF0aW9uPXRydWUmb2JqMF9wYXJhbXNfcD0teSZvYmowX3BhcmFtc19xPXgreiZvYmowX3BhcmFtc19yPS16KyUyRisxMCZvYmowX3BhcmFtc19uVmVjPTcmb2JqMV9raW5kPWZpZWxkJm9iajFfY29sb3I9JTIzZGM1ZTY2Jm9iajFfcGFyYW1zX3A9LXgmb2JqMV9wYXJhbXNfcT0wJm9iajFfcGFyYW1zX3I9eislMkIrMSZvYmoxX3BhcmFtc19uVmVjPTYmb2JqMl9raW5kPXN1cmZhY2Umb2JqMl9jb2xvcj0lMjMwZDA4ODcmb2JqMl9hbmltYXRpb249dHJ1ZSZvYmoyX3BhcmFtc19hPS0uMSZvYmoyX3BhcmFtc19iPS4xJm9iajJfcGFyYW1zX2M9LS4xJm9iajJfcGFyYW1zX2Q9LjEmb2JqMl9wYXJhbXNfeD0xKy0rdSslMkYrc3FydCUyODUlMjkrJTJCK3YqJTI4Mitjb3MlMjhzcXJ0JTI4NSUyOSp0JTI5KyUyRitzcXJ0JTI4NSUyOSUyOSZvYmoyX3BhcmFtc195PTErJTJCK3Yqc2luJTI4c3FydCUyODUlMjkqdCUyOSZvYmoyX3BhcmFtc196PTErJTJCKzIqdSslMkYrc3FydCUyODUlMjkrJTJCK3YqJTI4Y29zJTI4c3FydCUyODUlMjkqdCUyOSslMkYrc3FydCUyODUlMjklMjkmb2JqMl9wYXJhbXNfdDA9MCZvYmoyX3BhcmFtc190MT0yK3BpKyUyRitzcXJ0JTI4NSUyOQ=="
+                href="https://3demos.ctl.columbia.edu/?c2NhbGU9MC4zNiZzaG93UGFuZWw9ZmFsc2UmZ3JpZD1mYWxzZSZvcnRobz1mYWxzZSZvYmowX2tpbmQ9ZmllbGQmb2JqMF9jb2xvcj0lMjMwZDA4ODcmb2JqMF9hbmltYXRpb249dHJ1ZSZvYmowX3BhcmFtc194MD0tMiZvYmowX3BhcmFtc194MT0yJm9iajBfcGFyYW1zX3kwPS0yJm9iajBfcGFyYW1zX3kxPTImb2JqMF9wYXJhbXNfejA9MCZvYmowX3BhcmFtc196MT0yJm9iajBfcGFyYW1zX3A9LXkmb2JqMF9wYXJhbXNfcT14K3omb2JqMF9wYXJhbXNfcj0teislMkYrMTAmb2JqMF9wYXJhbXNfblZlYz03Jm9iajFfa2luZD1maWVsZCZvYmoxX2NvbG9yPSUyM2RjNWU2NiZvYmoxX3BhcmFtc194MD0tMiZvYmoxX3BhcmFtc194MT0yJm9iajFfcGFyYW1zX3kwPS0yJm9iajFfcGFyYW1zX3kxPTImb2JqMV9wYXJhbXNfejA9MCZvYmoxX3BhcmFtc196MT0yJm9iajFfcGFyYW1zX3A9LXgmb2JqMV9wYXJhbXNfcT0wJm9iajFfcGFyYW1zX3I9eislMkIrMSZvYmoxX3BhcmFtc19uVmVjPTgmb2JqMl9raW5kPXN1cmZhY2Umb2JqMl9jb2xvcj0lMjMwZDA4ODcmb2JqMl9hbmltYXRpb249dHJ1ZSZvYmoyX3BhcmFtc19hPS0uMSZvYmoyX3BhcmFtc19iPS4xJm9iajJfcGFyYW1zX2M9LS4xJm9iajJfcGFyYW1zX2Q9LjEmb2JqMl9wYXJhbXNfeD0xKy0rdSslMkYrc3FydCUyODUlMjkrJTJCK3YqJTI4Mitjb3MlMjhzcXJ0JTI4NSUyOSp0JTI5KyUyRitzcXJ0JTI4NSUyOSUyOSZvYmoyX3BhcmFtc195PTErJTJCK3Yqc2luJTI4c3FydCUyODUlMjkqdCUyOSZvYmoyX3BhcmFtc196PTErJTJCKzIqdSslMkYrc3FydCUyODUlMjkrJTJCK3YqJTI4Y29zJTI4c3FydCUyODUlMjkqdCUyOSslMkYrc3FydCUyODUlMjklMjkmb2JqMl9wYXJhbXNfdDA9MCZvYmoyX3BhcmFtc190MT0yK3BpKyUyRitzcXJ0JTI4NSUyOSZvYmoyX3BhcmFtc19tdT0x"
                 target="_blank"
                 rel="noopener noreferrer"
               >
